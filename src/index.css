@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.trans{
+  transition: all 0.3s ease-in-out;
+}
+.bgGragient {
+  background-image:
+      linear-gradient(rgb(27, 27, 27), rgba(0, 0, 0, 0.434)),
+      url('./assets/heroImg.jpg');
+      /* url('https://wallpapersmug.com/download/2560x1600/be5725/avengers-infinity-war-movie-poster-international.jpg'); */
+  background-size: cover; /* To ensure the image covers the entire element */
+  background-blend-mode: overlay; /* Optional: to blend the gradient and image nicely */
+}
+.bg-trans{
+background-color: rgba(24, 22, 22, 0.696);
+}
+.noScrollbar::-webkit-scrollbar{
+display: none;
+}
+.darkBlue
+{
+  background-color: rgba(10, 10, 36, 0.892);
+}
+.thinbar::-webkit-scrollbar{
+scrollbar-width: thin;
+}
+.inputbg{
+  background-color: rgba(58, 58, 58, 0.846);
+}
+.formbg{
+  background-color: rgba(0, 0, 0, 0.809);
+}
+/* ===== Scrollbar CSS ===== */
+  /* Firefox */
+  .App {
+    scrollbar-width: thin;
+    scrollbar-color: #eb142a #000000;
+
+  }
+
+  body{
+    background-color: black;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+  /* Chrome, Edge, and Safari */
+  body::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  body::-webkit-scrollbar-track {
+    background: #000000;
+  }
+
+  body::-webkit-scrollbar-thumb {
+    background-color: #eb142a;
+    border-radius: 54px;
+    border: 1px groove #000000;
+  }
+
+  .loading{
+    animation: loading 5s ease-in-out 0.1s infinite alternate ;
+  }
+  @keyframes loading {
+    from{
+      opacity: 20%;
+    }
+    to{
+
+      opacity: 1;
+    }
+
+  }
+  .dark{
+    background-color: black;
+    color: white;
+  }
+  .bg{
+    background-color: rgba(0, 8, 16, 0.989);
+  }
+
+  .blacktrans{
+    background-color: rgba(0, 0, 0, 0.187);
+  }
